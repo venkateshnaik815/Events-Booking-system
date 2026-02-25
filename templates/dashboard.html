@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="text-center mb-4">Welcome to Event Booking System 🎉</h2>
+<p class="text-center mb-5">Choose your event type and start booking easily.</p>
+
+<div class="row g-4">
+
+    <!-- Birthday Event -->
+    <div class="col-md-4">
+        <div class="card shadow h-100 text-center">
+            <div class="card-body">
+                <h4 class="card-title">🎂 Birthday Events</h4>
+                <p class="card-text">
+                    Celebrate your special day with amazing birthday event planning.
+                </p>
+                <a href="{{ url_for('events') }}" class="btn btn-primary">
+                    View Events
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Marriage Event -->
+    <div class="col-md-4">
+        <div class="card shadow h-100 text-center">
+            <div class="card-body">
+                <h4 class="card-title">💍 Marriage Events</h4>
+                <p class="card-text">
+                    Plan your dream wedding with our professional services.
+                </p>
+                <a href="{{ url_for('events') }}" class="btn btn-success">
+                    View Events
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pre-Wedding Event -->
+    <div class="col-md-4">
+        <div class="card shadow h-100 text-center">
+            <div class="card-body">
+                <h4 class="card-title">📸 Pre-Wedding Events</h4>
+                <p class="card-text">
+                    Capture beautiful memories before your big day.
+                </p>
+                <a href="{{ url_for('events') }}" class="btn btn-warning">
+                    View Events
+                </a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
